@@ -65,7 +65,7 @@ main {
   opacity: 0.45;
 }
 
-.main-nav > a:first-child {
+.main-nav > a {
   margin-bottom: 34px;
 }
 
@@ -107,6 +107,7 @@ h1 {
   transition: opacity 0.2s;
 }
 
+/* Keep a slightly larger separation before Instagram (Archive is second-last). */
 .main-nav > a:nth-last-child(2) {
   margin-bottom: 28px;
 }
@@ -186,7 +187,7 @@ footer {
     width: 280px;
   }
 
-  .main-nav > a:first-child {
+  .main-nav > a {
     margin-bottom: 31px;
   }
 
@@ -946,3 +947,397 @@ text-decoration: none;
 color: var(--accent);
 text-decoration: none;
 }
+
+
+/* Book / Mail Club pages */
+.publication-page,
+.mail-club-page {
+  width: min(680px, 100%);
+}
+
+.publication-intro {
+  max-width: 580px;
+  margin: -22px auto 62px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2;
+  text-align: left;
+}
+
+.publication-intro p {
+  margin: 0 0 1.2em;
+}
+
+.publication-list {
+  border-top: 1px solid #d8d8d8;
+}
+
+.publication-item {
+  padding: 26px 0;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.publication-item-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 150px;
+  gap: 28px;
+  align-items: center;
+  color: var(--accent);
+  text-decoration: none;
+  text-align: left;
+  transition: opacity 0.2s ease;
+}
+
+.publication-item-link:hover {
+  opacity: 0.55;
+}
+
+.publication-author {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.publication-item-copy h2 {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+}
+
+.publication-description {
+  margin: 0 0 13px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.publication-more {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.publication-image-placeholder,
+.publication-detail-image-placeholder,
+.mail-club-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d8d8d8;
+  background: #fafafa;
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.publication-image-placeholder {
+  aspect-ratio: 3 / 4;
+}
+
+.publication-detail-heading {
+  margin-top: 28px;
+  color: var(--accent);
+}
+
+.publication-detail-author {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.publication-detail-heading h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+}
+
+.publication-gallery {
+  width: min(620px, 100%);
+  margin: 0 auto;
+}
+
+.publication-detail-image-placeholder {
+  width: 100%;
+  min-height: 280px;
+  aspect-ratio: 4 / 3;
+}
+
+.publication-detail-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 24px;
+}
+
+.publication-detail-copy {
+  width: min(620px, 100%);
+  margin: 58px auto 0;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.05;
+  text-align: left;
+}
+
+.publication-detail-copy p {
+  margin: 0 0 2em;
+}
+
+.publication-information {
+  margin-top: 68px;
+  text-align: left;
+}
+
+.publication-information h2 {
+  margin: 0 0 28px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.publication-information .event-list > div:first-child {
+  border-top: 1px solid #d8d8d8;
+}
+
+.publication-purchase,
+.mail-club-subscribe {
+  margin: 64px 0 0;
+  text-align: center;
+}
+
+.publication-purchase a,
+.mail-club-subscribe a {
+  color: var(--accent);
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  transition: opacity 0.2s ease;
+}
+
+.publication-purchase a:hover,
+.mail-club-subscribe a:hover {
+  opacity: 0.55;
+}
+
+.publication-home-link {
+  margin-top: 18px;
+}
+
+.mail-club-content {
+  width: min(580px, 100%);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.mail-club-content h2 {
+  margin: 0 0 34px;
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.mail-club-image-placeholder {
+  width: min(460px, 100%);
+  min-height: 210px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto 48px;
+}
+
+.mail-club-description {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.05;
+}
+
+.mail-club-description p {
+  margin: 0 0 2em;
+}
+
+@media (max-width: 600px) {
+  .publication-intro {
+    margin: -8px auto 46px;
+    font-size: 14px;
+  }
+
+  .publication-item {
+    padding: 20px 0;
+  }
+
+  .publication-item-link {
+    grid-template-columns: minmax(0, 1fr) 108px;
+    gap: 16px;
+  }
+
+  .publication-item-copy h2 {
+    font-size: 16px;
+  }
+
+  .publication-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .publication-detail-heading h2 {
+    font-size: 18px;
+  }
+
+  .publication-detail-image-placeholder {
+    min-height: 190px;
+  }
+
+  .publication-detail-copy {
+    margin-top: 44px;
+    font-size: 14px;
+  }
+
+  .publication-information {
+    margin-top: 54px;
+  }
+
+  .publication-purchase,
+  .mail-club-subscribe {
+    margin-top: 52px;
+  }
+
+  .mail-club-content h2 {
+    margin-bottom: 28px;
+    font-size: 18px;
+  }
+
+  .mail-club-image-placeholder {
+    margin-bottom: 38px;
+  }
+
+  .mail-club-description {
+    font-size: 14px;
+  }
+}
+
+
+/* Book detail: poem, author profile and publisher's note */
+.publication-poem {
+  margin: 0 0 68px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.2;
+  letter-spacing: 0.025em;
+  text-align: left;
+}
+
+.publication-poem p {
+  margin: 0;
+}
+
+.publication-text-section {
+  margin-top: 68px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.05;
+  text-align: left;
+}
+
+.publication-text-section h2 {
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.publication-text-section p {
+  margin: 0 0 1.8em;
+}
+
+.publication-quote {
+  margin: 2.5em 0;
+  padding: 0 0 0 1.2em;
+  border-left: 1px solid #cfcfcf;
+  font-size: 14px;
+  line-height: 2.05;
+}
+
+.publication-quote cite {
+  display: block;
+  margin-top: 1em;
+  font-size: 13px;
+  font-style: normal;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .publication-poem {
+    margin-bottom: 54px;
+    font-size: 14px;
+    line-height: 2.1;
+  }
+
+  .publication-text-section {
+    margin-top: 56px;
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .publication-text-section h2 {
+    margin-bottom: 22px;
+    font-size: 15px;
+  }
+
+  .publication-quote {
+    font-size: 13px;
+  }
+}
+
+/* Bookページの横罫線 */
+.publication-detail-page hr {
+  border: none;
+  border-top: 1px solid #cfcfcf;
+  width: 100%;
+  margin: 2.5em 0;
+}
+
+/* Book list: actual cover image */
+.publication-list-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Mail Club: coming soon */
+.mail-club-coming-soon {
+  width: min(420px, 100%);
+  margin: 70px auto 100px;
+  text-align: center;
+}
+.mail-club-logo {
+  display: block;
+  width: min(300px, 80%);
+  height: auto;
+  margin: 0 auto 42px;
+}
+.mail-club-coming-text {
+  margin: 0;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+}
+@media (max-width: 600px) {
+  .mail-club-coming-soon {
+    margin: 52px auto 76px;
+  }
+  .mail-club-logo {
+    width: min(260px, 80%);
+    margin-bottom: 34px;
+  }
+}
+
