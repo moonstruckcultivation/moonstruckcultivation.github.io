@@ -1,0 +1,1343 @@
+/* Moonstruck Cultivation — shared site styles */
+:root {
+  --text: #222;
+  --muted: #666;
+  --accent: #357e9c;
+  --soldout: #d63333;
+}
+
+html {
+  background: #fff;
+}
+
+a {
+  color: var(--accent);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Libre Franklin", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 300;
+  text-align: center;
+}
+
+main {
+  width: min(760px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 3.5vh 20px 24px;
+}
+
+.logo {
+  display: inline-block;
+  margin-bottom: 36px;
+}
+
+.logo img {
+  display: block;
+  width: 336px;
+  max-width: 82vw;
+  height: auto;
+}
+
+.main-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-nav > a, .menu-link {
+  margin: 0;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.main-nav > a:hover, .menu-link:hover, .details-link:hover, .back-link:hover {
+  opacity: 0.45;
+}
+
+.main-nav > a {
+  margin-bottom: 34px;
+}
+
+.next-gathering {
+  margin: 0 0 34px;
+}
+
+.menu-link {
+  display: inline-block;
+  margin-bottom: 18px;
+}
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.date {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 17px;
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+}
+
+.details-link {
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+/* Keep a slightly larger separation before Instagram (Archive is second-last). */
+.main-nav > a:nth-last-child(2) {
+  margin-bottom: 28px;
+}
+
+footer {
+  padding-top: 58px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.language-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #888;
+  font: inherit;
+  font-weight: 300;
+  cursor: pointer;
+  transition: color 0.2s, opacity 0.2s;
+}
+
+.language-button:hover {
+  opacity: 0.55;
+}
+
+.language-button.is-active {
+  color: var(--accent);
+}
+
+.word-notes p {
+  margin: 0 0 5px;
+}
+
+.word-notes span {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.about-copy, .venue-section {
+  font-size: 17px;
+  line-height: 2.15;
+  letter-spacing: 0.012em;
+}
+
+.about-copy p, .venue-section p {
+  margin: 0 0 2.15em;
+}
+
+.fields {
+  color: #444;
+}
+
+.accent-text {
+  color: var(--accent);
+}
+
+.back-link {
+  display: block;
+  width: fit-content;
+  margin: 104px 0 0;
+  color: var(--accent);
+  font-size: 13px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding-top: 4.5vh;
+  }
+
+  .logo {
+    margin-bottom: 34px;
+  }
+
+  .logo img {
+    width: 280px;
+  }
+
+  .main-nav > a {
+    margin-bottom: 31px;
+  }
+
+  .menu-link {
+    margin-bottom: 17px;
+  }
+
+  .next-gathering {
+    margin-bottom: 32px;
+  }
+
+  footer {
+    padding-top: 52px;
+  }
+
+  .about-page {
+    padding: 52px 24px 48px;
+  }
+
+  .about-header {
+    margin-bottom: 58px;
+  }
+
+  .about-title {
+    font-size: 34px;
+  }
+
+  .language-switcher {
+    margin-top: 17px;
+    font-size: 10px;
+  }
+
+  .language-content {
+    max-width: 100%;
+  }
+
+  .word-notes {
+    margin-bottom: 50px;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+
+  .tagline {
+    margin-bottom: 56px;
+    font-size: 25px;
+  }
+
+  .tagline span {
+    margin-top: 8px;
+    font-size: 14px;
+  }
+
+  .about-copy, .venue-section {
+    font-size: 16px;
+    line-height: 2.08;
+  }
+
+  .about-copy p, .venue-section p {
+    margin-bottom: 2em;
+  }
+
+  .venue-section {
+    margin-top: 100px;
+  }
+
+  .venue-section h2 {
+    margin-bottom: 29px;
+    font-size: 13px;
+  }
+
+  .back-link {
+    margin-top: 84px;
+  }
+}
+
+.about-page {
+  padding: 78px 40px 64px;
+  text-align: left;
+  width: min(680px, 100%);
+  padding-top: 82px;
+}
+
+.about-header {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.about-logo img {
+  display: block;
+  width: 500px;
+  max-width: 90%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.language-content {
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.word-notes {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+  margin-bottom: 78px;
+  text-align: center;
+}
+
+.tagline span {
+  display: inline-block;
+  margin-top: 10px;
+  letter-spacing: 0.01em;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+@media (max-width: 600px) {
+  .about-page {
+    padding-top: 58px;
+  }
+
+  .about-title {
+    font-size: 28px;
+  }
+
+  .about-logo {
+    margin-top: 62px;
+    margin-bottom: 72px;
+  }
+
+  .about-logo img {
+    width: 420px;
+  }
+
+  .word-notes {
+    margin-bottom: 64px;
+  }
+
+  .tagline {
+    margin-bottom: 62px;
+  }
+
+  .tagline span {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-title {
+    font-size: 22px;
+  }
+
+  .about-logo {
+    margin-top: 32px;
+    margin-bottom: 38px;
+  }
+
+  html[lang="ja"] .about-logo {
+    margin-bottom: 44px;
+  }
+
+  .tagline {
+    margin-bottom: 48px;
+  }
+
+  .venue-section {
+    margin-top: 76px;
+  }
+
+  .venue-section h2 {
+    margin-bottom: 26px;
+    font-size: 15px;
+  }
+}
+
+.about-title {
+  margin: 0;
+  color: var(--text);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  text-align: center;
+  font-size: 20px;
+}
+
+.about-logo {
+  margin: 76px auto 88px;
+  text-align: center;
+  margin-top: 36px !important;
+  margin-bottom: 52px !important;
+}
+
+html[lang="ja"] .about-logo {
+  margin-bottom: 62px !important;
+}
+
+.tagline {
+  margin: 0 0 68px;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  color: var(--accent);
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.venue-section {
+  padding-top: 0;
+  border-top: 0;
+  margin-top: 76px;
+}
+
+.venue-section h2 {
+  margin: 0 0 34px;
+  color: var(--text);
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 28px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .about-title {
+    font-size: 19px;
+  }
+
+  .about-logo {
+    margin-top: 18px !important;
+    margin-bottom: 28px !important;
+  }
+
+  html[lang="ja"] .about-logo {
+    margin-bottom: 36px !important;
+  }
+
+  .tagline {
+    margin-bottom: 44px;
+  }
+
+  .venue-section {
+    margin-top: 64px;
+  }
+
+  .venue-section h2 {
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+}
+
+.details-page {
+  width: min(760px, 100%);
+  padding: 66px 32px 64px;
+  text-align: center;
+}
+
+.details-header {
+  margin-bottom: 44px;
+}
+
+.details-title {
+  margin: 0;
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.075em;
+  line-height: 1.25;
+}
+
+.flyer-link {
+  display: block;
+  width: min(660px, 100%);
+  margin: 0 auto;
+  line-height: 0;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.flyer-link:hover {
+  opacity: 0.9;
+}
+
+.event-flyer {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.event-information h2 {
+  margin: 0 0 40px;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.event-list {
+  margin: 0;
+}
+
+.details-back-link {
+  margin: 76px auto 0;
+}
+
+@media (max-width: 600px) {
+  .details-page {
+    padding: 48px 20px 48px;
+  }
+
+  .details-header {
+    margin-bottom: 32px;
+  }
+
+  .details-title {
+    font-size: 20px;
+  }
+
+  .event-information {
+    margin-top: 56px;
+  }
+
+  .event-information h2 {
+    margin-bottom: 28px;
+  }
+
+  .event-list > div {
+    display: block;
+    padding: 18px 0;
+  }
+
+  .event-list dt {
+    margin-bottom: 5px;
+    font-size: 13px;
+  }
+
+  .event-list dd {
+    font-size: 15px;
+  }
+
+  .details-back-link {
+    margin-top: 60px;
+  }
+}
+
+.details-event-heading {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--accent);
+}
+
+.details-event-heading p {
+  margin: 0;
+  font-size: clamp(16px, 2vw, 22px);
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+@media (max-width: 640px) {
+  .details-event-heading {
+    margin-top: 14px;
+  }
+
+  .details-event-heading p {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+}
+
+.details-event-series, .details-event-date {
+  font-size: 13px;
+}
+
+.event-copy p {
+  margin: 0 0 2em;
+}
+
+.event-summary {
+  margin-bottom: 68px;
+}
+
+.event-summary a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  transition: opacity 0.2s ease;
+}
+
+.event-summary a:hover {
+  opacity: 0.55;
+}
+
+.profile p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .details-event-series, .details-event-date {
+    font-size: 12px;
+  }
+
+  .event-copy {
+    margin-top: 54px;
+    font-size: 14px;
+    line-height: 1.95;
+  }
+
+  .event-summary {
+    margin-bottom: 54px;
+  }
+
+  .event-description {
+    margin-bottom: 66px;
+  }
+
+  .profiles h2 {
+    margin-bottom: 36px;
+    font-size: 16px;
+  }
+
+  .profile + .profile {
+    margin-top: 52px;
+  }
+
+  .profile h3 {
+    font-size: 15px;
+  }
+}
+
+.details-event-heading .details-event-series, .details-event-heading .details-event-date {
+  font-size: clamp(12px, 1.45vw, 15px);
+  line-height: 1.5;
+}
+
+.event-copy {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 2;
+  letter-spacing: 0.015em;
+  width: min(620px, 100%);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.event-information {
+  margin: 74px auto 0;
+  text-align: left;
+  width: 100%;
+  margin-top: 66px;
+}
+
+.event-list > div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  column-gap: 30px;
+  padding: 18px 0;
+  border-top: 1px solid #cfcfcf;
+}
+
+.event-list > div:last-child {
+  border-bottom: 1px solid #cfcfcf;
+}
+
+.event-list dt, .event-list dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.75;
+  font-weight: 500;
+}
+
+.event-list dt {
+  font-weight: 500;
+  color: var(--text);
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+.event-list dd {
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+.event-list dd span {
+  color: #555;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.event-list a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.event-description {
+  margin-bottom: 82px;
+  margin-top: 72px;
+  font-size: 16px;
+  line-height: 2.05;
+}
+
+.event-description p {
+  margin: 0 0 2em;
+}
+
+.profiles {
+  margin-top: 82px;
+}
+
+.profiles h2 {
+  color: var(--text);
+  letter-spacing: 0.02em;
+  margin: 0 0 42px;
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.profile + .profile {
+  margin-top: 54px;
+}
+
+.profile h3 {
+  color: var(--text);
+  line-height: 1.5;
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.profile p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 2;
+}
+
+@media (max-width: 600px) {
+  .details-event-heading .details-event-series, .details-event-heading .details-event-date {
+    font-size: 12px;
+  }
+
+  .event-information {
+    margin-top: 52px;
+  }
+
+  .event-list > div {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    column-gap: 18px;
+    padding: 16px 0;
+  }
+
+  .event-list dt {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .event-list dd {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .event-description {
+    margin-top: 58px;
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .profiles {
+    margin-top: 68px;
+  }
+}
+
+.details-event-heading .details-event-date {
+  color: #111;
+}
+
+.details-event-heading .details-event-series {
+  color: #111;
+  margin-bottom: 1.5em;
+}
+
+.page-section-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.details-kicker {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  margin: 0 0 52px;
+}
+
+.archive-page {
+  width: min(680px, 100%);
+  padding: 78px 40px 64px;
+  text-align: left;
+}
+
+.archive-header {
+  margin-bottom: 72px;
+}
+
+.archive-section {
+  border-top: 1px solid #d8d8d8;
+  padding-top: 22px;
+}
+
+.archive-year {
+  margin: 0 0 28px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+}
+
+.archive-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-item {
+  padding: 0 0 28px;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.archive-item + .archive-item {
+  padding-top: 28px;
+}
+
+.archive-item a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.archive-item a:hover {
+  opacity: 0.45;
+}
+
+.archive-title {
+  display: block;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+.archive-date {
+  display: block;
+  margin-top: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .page-section-title {
+    font-size: 19px;
+  }
+
+  .archive-page {
+    padding: 52px 24px 48px;
+  }
+
+  .archive-header {
+    margin-bottom: 54px;
+  }
+
+  .details-kicker {
+    margin-bottom: 42px;
+  }
+}
+
+.event-description-quote {
+  margin: 0 0 2.2em;
+}
+
+.event-description-quote p {
+  margin-bottom: 0.7em;
+}
+
+.event-description-quote p:last-child {
+  text-align: right;
+}
+
+.event-description-signature {
+  margin-top: 3em !important;
+  text-align: right;
+}
+
+.event-description-title {
+  margin: 0 0 3em;
+  color: var(--text);
+  font-size: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  text-align: center;
+  font-weight: 600;
+}
+
+.event-description-quote p:first-child {
+  font-style: italic;
+}
+
+.soldout {
+  color: var(--soldout) !important;
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+/* Next Gathering 全体をクリック可能にする */
+.gathering-link {
+display: block;
+color: var(--accent);
+text-decoration: none;
+}
+
+/* リンクに下線を表示しない */
+.gathering-link,
+.gathering-link,
+.gathering-link,
+.gathering-link,
+.gathering-link {
+color: var(--accent);
+text-decoration: none;
+}
+
+/* Next Gathering内の文字色を統一する */
+.gathering-link .menu-link,
+.gathering-link .date,
+.gathering-link h1,
+.gathering-link .details-link {
+color: var(--accent);
+text-decoration: none;
+}
+
+
+/* Book / Mail Club pages */
+.publication-page,
+.mail-club-page {
+  width: min(680px, 100%);
+}
+
+.publication-intro {
+  max-width: 580px;
+  margin: -22px auto 62px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2;
+  text-align: left;
+}
+
+.publication-intro p {
+  margin: 0 0 1.2em;
+}
+
+.publication-list {
+  border-top: 1px solid #d8d8d8;
+}
+
+.publication-item {
+  padding: 26px 0;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.publication-item-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 150px;
+  gap: 28px;
+  align-items: center;
+  color: var(--accent);
+  text-decoration: none;
+  text-align: left;
+  transition: opacity 0.2s ease;
+}
+
+.publication-item-link:hover {
+  opacity: 0.55;
+}
+
+.publication-author {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.publication-item-copy h2 {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: 0.025em;
+  line-height: 1.5;
+}
+
+.publication-description {
+  margin: 0 0 13px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.publication-more {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.publication-image-placeholder,
+.publication-detail-image-placeholder,
+.mail-club-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d8d8d8;
+  background: #fafafa;
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.publication-image-placeholder {
+  aspect-ratio: 3 / 4;
+}
+
+.publication-detail-heading {
+  margin-top: 28px;
+  color: var(--accent);
+}
+
+.publication-detail-author {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.publication-detail-heading h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+}
+
+.publication-gallery {
+  width: min(620px, 100%);
+  margin: 0 auto;
+}
+
+.publication-detail-image-placeholder {
+  width: 100%;
+  min-height: 280px;
+  aspect-ratio: 4 / 3;
+}
+
+.publication-detail-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 24px;
+}
+
+.publication-detail-copy {
+  width: min(620px, 100%);
+  margin: 58px auto 0;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.05;
+  text-align: left;
+}
+
+.publication-detail-copy p {
+  margin: 0 0 2em;
+}
+
+.publication-information {
+  margin-top: 68px;
+  text-align: left;
+}
+
+.publication-information h2 {
+  margin: 0 0 28px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.publication-information .event-list > div:first-child {
+  border-top: 1px solid #d8d8d8;
+}
+
+.publication-purchase,
+.mail-club-subscribe {
+  margin: 64px 0 0;
+  text-align: center;
+}
+
+.publication-purchase a,
+.mail-club-subscribe a {
+  color: var(--accent);
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  transition: opacity 0.2s ease;
+}
+
+.publication-purchase a:hover,
+.mail-club-subscribe a:hover {
+  opacity: 0.55;
+}
+
+.publication-home-link {
+  margin-top: 18px;
+}
+
+.mail-club-content {
+  width: min(580px, 100%);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.mail-club-content h2 {
+  margin: 0 0 34px;
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.mail-club-image-placeholder {
+  width: min(460px, 100%);
+  min-height: 210px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto 48px;
+}
+
+.mail-club-description {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.05;
+}
+
+.mail-club-description p {
+  margin: 0 0 2em;
+}
+
+@media (max-width: 600px) {
+  .publication-intro {
+    margin: -8px auto 46px;
+    font-size: 14px;
+  }
+
+  .publication-item {
+    padding: 20px 0;
+  }
+
+  .publication-item-link {
+    grid-template-columns: minmax(0, 1fr) 108px;
+    gap: 16px;
+  }
+
+  .publication-item-copy h2 {
+    font-size: 16px;
+  }
+
+  .publication-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .publication-detail-heading h2 {
+    font-size: 18px;
+  }
+
+  .publication-detail-image-placeholder {
+    min-height: 190px;
+  }
+
+  .publication-detail-copy {
+    margin-top: 44px;
+    font-size: 14px;
+  }
+
+  .publication-information {
+    margin-top: 54px;
+  }
+
+  .publication-purchase,
+  .mail-club-subscribe {
+    margin-top: 52px;
+  }
+
+  .mail-club-content h2 {
+    margin-bottom: 28px;
+    font-size: 18px;
+  }
+
+  .mail-club-image-placeholder {
+    margin-bottom: 38px;
+  }
+
+  .mail-club-description {
+    font-size: 14px;
+  }
+}
+
+
+/* Book detail: poem, author profile and publisher's note */
+.publication-poem {
+  margin: 0 0 68px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.2;
+  letter-spacing: 0.025em;
+  text-align: left;
+}
+
+.publication-poem p {
+  margin: 0;
+}
+
+.publication-text-section {
+  margin-top: 68px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2.05;
+  text-align: left;
+}
+
+.publication-text-section h2 {
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.publication-text-section p {
+  margin: 0 0 1.8em;
+}
+
+.publication-quote {
+  margin: 2.5em 0;
+  padding: 0 0 0 1.2em;
+  border-left: 1px solid #cfcfcf;
+  font-size: 14px;
+  line-height: 2.05;
+}
+
+.publication-quote cite {
+  display: block;
+  margin-top: 1em;
+  font-size: 13px;
+  font-style: normal;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .publication-poem {
+    margin-bottom: 54px;
+    font-size: 14px;
+    line-height: 2.1;
+  }
+
+  .publication-text-section {
+    margin-top: 56px;
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .publication-text-section h2 {
+    margin-bottom: 22px;
+    font-size: 15px;
+  }
+
+  .publication-quote {
+    font-size: 13px;
+  }
+}
+
+/* Bookページの横罫線 */
+.publication-detail-page hr {
+  border: none;
+  border-top: 1px solid #cfcfcf;
+  width: 100%;
+  margin: 2.5em 0;
+}
+
+/* Book list: actual cover image */
+.publication-list-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Mail Club: coming soon */
+.mail-club-coming-soon {
+  width: min(420px, 100%);
+  margin: 70px auto 100px;
+  text-align: center;
+}
+.mail-club-logo {
+  display: block;
+  width: min(300px, 80%);
+  height: auto;
+  margin: 0 auto 42px;
+}
+.mail-club-coming-text {
+  margin: 0;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+}
+@media (max-width: 600px) {
+  .mail-club-coming-soon {
+    margin: 52px auto 76px;
+  }
+  .mail-club-logo {
+    width: min(260px, 80%);
+    margin-bottom: 34px;
+  }
+}
+
