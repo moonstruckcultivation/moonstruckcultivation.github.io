@@ -65,7 +65,7 @@ main {
   opacity: 0.45;
 }
 
-.main-nav > a {
+.main-nav > a:first-child {
   margin-bottom: 34px;
 }
 
@@ -107,7 +107,6 @@ h1 {
   transition: opacity 0.2s;
 }
 
-/* Keep a slightly larger separation before Instagram (Archive is second-last). */
 .main-nav > a:nth-last-child(2) {
   margin-bottom: 28px;
 }
@@ -187,7 +186,7 @@ footer {
     width: 280px;
   }
 
-  .main-nav > a {
+  .main-nav > a:first-child {
     margin-bottom: 31px;
   }
 
@@ -1341,3 +1340,90 @@ text-decoration: none;
   }
 }
 
+/* Final layout refinements */
+.main-nav > a {
+  display: block;
+  margin: 0 0 34px !important;
+}
+.main-nav > a:nth-last-child(2) {
+  margin-bottom: 28px !important;
+}
+
+/* Book list: remove link styling from the entire clickable card */
+.publication-item-link,
+.publication-item-link:visited,
+.publication-item-link:hover,
+.publication-item-link:active,
+.publication-item-link * {
+  color: var(--text) !important;
+  text-decoration: none !important;
+}
+.publication-item-link {
+  grid-template-columns: minmax(0, 1fr) 135px;
+  gap: 26px;
+  align-items: center;
+}
+.publication-item-copy h2 {
+  color: var(--text) !important;
+  font-weight: 400;
+}
+.publication-more {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--text) !important;
+}
+.publication-image-placeholder {
+  width: 135px;
+  max-width: 100%;
+  aspect-ratio: auto;
+  border: none;
+  background: transparent;
+  align-self: center;
+}
+.publication-list-cover {
+  display: block;
+  width: 100%;
+  max-width: 135px;
+  height: auto;
+  object-fit: contain;
+}
+.publication-item {
+  padding: 34px 0;
+}
+
+/* Mail Club: keep the logo modest in size */
+.mail-club-logo {
+  width: min(180px, 65%);
+  max-width: 180px;
+  height: auto;
+}
+.mail-club-coming-soon {
+  margin-top: 48px;
+}
+
+@media (max-width: 600px) {
+  .main-nav > a {
+    margin-bottom: 31px !important;
+  }
+  .main-nav > a:nth-last-child(2) {
+    margin-bottom: 28px !important;
+  }
+  .publication-item-link {
+    grid-template-columns: minmax(0, 1fr) 100px;
+    gap: 14px;
+  }
+  .publication-item {
+    padding: 24px 0;
+  }
+  .publication-image-placeholder {
+    width: 100px;
+  }
+  .publication-list-cover {
+    max-width: 100px;
+  }
+  .mail-club-logo {
+    width: min(150px, 60%);
+    max-width: 150px;
+  }
+}
